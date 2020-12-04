@@ -14,7 +14,6 @@ library(dplyr)
 library(maps)
 library(ggplot2)
 library(scales)
-library(gtools)
 world_map <- map_data("world")
 phyl <- read.csv("bold_phylodiv_results.csv")
 Coleoptera <- phyl %>%
